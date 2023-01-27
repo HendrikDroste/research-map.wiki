@@ -11,4 +11,5 @@ Wiki Structure
 9. Architectural Decisions
 10. Quality Requirements
 11. Risks and Technical Debt
-12. Glossary
+12. Potential Features
+13. Glossary
