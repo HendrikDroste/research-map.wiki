@@ -1,4 +1,3 @@
-## Reflection of the project procedures
 
 In this chapter, the applied practices of project management and software development are reflected and lessons learned are documented. This chapter thus relates to chapter 1c, in which the project approach is documented. In chapter 1c the following things were listed, which are now reflected on:
 •	Organisational structure of the team
