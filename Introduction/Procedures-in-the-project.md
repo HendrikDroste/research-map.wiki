@@ -2,14 +2,14 @@
 
 At the beginning of the project, the team was divided into "architecture" teams based on the previous knowledge and wishes of the individual members. The team was thus structured as follows:
 
-![team1](uploads/d14ee29e99e65754d00889d404e999eb/team1.PNG)					
+![team1](uploads/449b928d0f76dc371cf87999a7c2d51d/team1.PNG)
 
 As can already be seen, the individual teams were still divided into sub-teams. However, these sub-teams should rather be seen as areas of responsibility within the teams. This means that, for example, one person within the backend team was primarily responsible for web scraping, but also dealt with other backend issues. 
 In addition to the team division, the team appointed a permanent project manager at the beginning of the project. This person was mainly responsible for the coordination between the teams and the long-term time planning.
 During the project work, the team's organisational structure changed. The reasons for the change are discussed in detail in chapter 6. After the organisation changed, the members were no longer strictly divided into "Architecture" teams but were part of "Architecture" and "Feature" teams. This can be visualised in the following diagram:
 
-![team1](uploads/226a7f140ee73b2d2e93616d32ff6fce/team1.PNG)
-![team2](uploads/bdffefa035fd94dd6508426644a3c45d/team2.PNG)
+![team1](uploads/61fe16916274f7e962878822c4813422/team1.PNG)
+![team2](uploads/ae08ba9056af5ba8b9977328b8e59e26/team2.PNG)
 
 As can be seen, during the project a team organisation emerged in which teams existed in different forms of the two dimensions "Architecture" and "Feature", so that most members were located in different teams at the same time. The diagram also shows that the members within the "Architecture" teams were responsible for different features and the members within the "Feature" teams were responsible for implementing the feature for their part of the architecture. An example of this team organisation is that there was a "feature" team that took care of the implementation of the "Topic Network" chart. The members of this "feature" team came from the "architecture" teams for the frontend and the backend respectively.
 The relationship between the lecturers and the students during the project work shows certain parallels to the roles of the project management framework Scrum. The lecturers have certain similarities to the role of the "Product Owner" and the students have similarities to the role of the "Development Team". The similarities of the lecturers to the role of the product owner are that the lecturers represent the interests of the university as a stakeholder and have set a guiding framework for the developed software so that the result of the project also meets the expectations and requirements of the university. The similarities between the students and the role of the "Development Team" are that we implemented the tasks independently and on our own responsibility. The significant difference between the work of this project seminar and the roles of Scrum is the degree of freedom we had as students in the implementation. While the "product owners" in Scrum firmly specify which features are to be implemented, the lecturers in this project seminar only provided a guiding framework, so that we students could decide independently not only how to implement the features, but also what features to implement.
