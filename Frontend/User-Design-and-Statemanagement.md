@@ -4,41 +4,31 @@ The interactive researchmap offers different views that are related to the four 
 
 ### View Structure of IS Department
 
-screenshot einfügen @Leo Pu 
-
-Tooltip text einfügen und weiter ausformulieren (3-4 Sätze) @Gabriel Sobotta 
+![sunburst](uploads/c7afc733d329782f3377a735f75bffe0/sunburst.PNG)
 
 This chart shows the publications sorted by chairs at the top level. After the chair level, the publications are assigned to the professors. On the next level, the publications are categorized by year. On the lowest level the publications can be selected by clicking on them. Then a publication tab appears in which the publications are displayed.
 
 ### Topic Network
 
-screenshot einfügen @Leo Pu 
-
-Tooltip text einfügen und weiter ausformulieren (3-4 Sätze) @Gabriel Sobotta 
+![network](uploads/32bea6c59a4f64b332199b2af5f8a8e3/network.PNG)
 
 The network chart shows research topics in information systems and their connections. Similar topics are displayed close to each other.
 
 ### Topic Trends
 
-screenshot einfügen @Leo Pu 
-
-Tooltip text einfügen und weiter ausformulieren (3-4 Sätze) @Gabriel Sobotta 
+![trends](uploads/7099e8a64c3321bc541aae43ebe3a6f8/trends.PNG)
 
 The linechart shows the number of publications per year on selected topics. A topic consists of three related keywords. Up to three topics can be displayed in the chart at the same time using the drop-down menus, showing the trend of the topics over the years. If a datapoint is clicked, the corresponding publications are revealed. 
 
 ### Topic Overview
 
-screenshot einfügen @Leo Pu 
-
-Tooltip text einfügen und weiter ausformulieren (3-4 Sätze) @Gabriel Sobotta 
+![wordcloud](uploads/9f6056aaa39d1ce797214601946a2c3b/wordcloud.PNG)
 
 The wordcloud represents an overview of the institute's activities. The more frequently a word appears in the publications, the more prominently it is displayed.
 
 ### Research Output
 
-screenshot einfügen @Leo Pu 
-
-Tooltip text einfügen und weiter ausformulieren (3-4 Sätze) @Gabriel Sobotta 
+![researchoutput](uploads/63269f31bffc1912f9fac6bcafa5541e/researchoutput.PNG)
 
 The bar chart represents the number of published publications of the Institute of Information Systems per year. The number of publications per year is broken down for each chair individually.
 
@@ -46,13 +36,13 @@ The bar chart represents the number of published publications of the Institute o
 
 ### Empty Search
 
-screenshot einfügen @Leo Pu 
+![emptysearch](uploads/fde4d68ab32af9e594b453d9352df16c/emptysearch.PNG)
 
 kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
 
 ### Search Result
 
-screenshot einfügen @Leo Pu 
+![search](uploads/52439678621ce0fbaa5ff0a5c05ea1f8/search.PNG)
 
 kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
 
@@ -60,7 +50,7 @@ kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze
 
 ### Publication View
 
-screenshot einfügen @Leo Pu 
+![publikationsansicht](uploads/fcbe79b207fed333ad37a497eb47a805/publikationsansicht.PNG)
 
 kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
 
@@ -68,7 +58,7 @@ kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze
 
 ### Author View
 
-screenshot einfügen @Leo Pu 
+![autorenansicht](uploads/5b41b1c1facbc11b290a65b706311d72/autorenansicht.PNG)
 
 kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
 
