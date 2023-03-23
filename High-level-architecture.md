@@ -1,4 +1,3 @@
-# High-level architecture
 ## Overview
 
 ![FLK_overview.drawio](uploads/e64e8fb3dd7e84f1e25120447dd1a4c7/FLK_overview.drawio.png)
