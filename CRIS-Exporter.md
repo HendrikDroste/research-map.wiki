@@ -4,7 +4,7 @@
 
 ![CRIS_Exporter_overview](uploads/e987bc8ee6951951113341e9a497a294/CRIS_Exporter_overview.png)
 
-The CRIS Exporter is used to export the data from CRIS Database ([documentation](https://confluence.uni-muenster.de/display/CRISWWU)) to the Data Lake of the Research Map. The export is always a **full export**. Due to technical and data privacy restrictions, it is not possible to use a delta export.
+The [CRIS Exporter](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/tree/develop/Cris_exporter) is used to export the data from CRIS Database ([documentation](https://confluence.uni-muenster.de/display/CRISWWU)) to the Data Lake of the Research Map. The export is always a **full export**. Due to technical and data privacy restrictions, it is not possible to use a delta export.
 
 ### Folder Structure
 
