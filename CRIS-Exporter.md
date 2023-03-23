@@ -1,5 +1,3 @@
-# CRIS Exporter
-
 ## Overview
 
 ![CRIS_Exporter_overview](uploads/e987bc8ee6951951113341e9a497a294/CRIS_Exporter_overview.png)
