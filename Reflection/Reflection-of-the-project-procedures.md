@@ -32,5 +32,7 @@ Using Microsoft Teams for communication and collaboration brought advantages and
 ### Other Lessons Learned
 
 The design of team meetings can be counted among the further lessons learned. In addition to the jour fixes, the team also held internal discussions. Depending on the topic, only some or all ten project members were present. One important learning was that the meetings were much more efficient when an agenda was defined in advance. As a result, it happened less often that people digressed from the topic. In addition, the team also improved independently in managing the meeting. While in the first meetings with all project members many people introduced points that were only relevant for individual members (for example, a comment on a backend-specific topic), the later meetings with all project members were conducted efficiently and only points were introduced that were also important for all ten people.
+
 The joint hackathons were very fruitful for the project work. As has already been made clear in many places in this documentation, the communication effort in the project was high and the knowledge of the project members was very distributed. The joint hackathons enabled problems to be solved quickly in the group and tasks to be coordinated efficiently. On these days, particularly great progress was always made in the development.
+
 In summary, it can be said that the members of the project were able to acquire many new competencies regarding project management and software development through the project seminar.
