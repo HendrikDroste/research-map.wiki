@@ -14,14 +14,12 @@ The implementation of this feature is realized via clustering. The program is ex
 
 **The steps in detail**:
 
-1. Reading the data from the database **"FLK_Data_Lake "** and the collection "**publication_filled "**. Only the columns that are needed for processing : "**id "**, **"title_nlp "**, **"keywords_nlp "**, **"abstract_nlp", "publYear "** are read in. The strings in the columns ending with **"_nlp "** have all been translated uniformly into English beforehand. For more information, see the Translator page.
+1. Reading the data from the database **"FLK_Data_Lake "** and the collection "**publication_filled "**. Only the columns that are needed for processing : "**id "**, **"title_nlp "**, **"keywords_nlp "**, **"abstract_nlp", "publYear "** are read in. The strings in the columns ending with **"_nlp "** have all been translated uniformly into English beforehand. For more information, see the [Translator page](Translator).
 2. Create one long string from the existing data on publications. This is done by following the format (**Title**, **Abstracts**, **Keywords**). If something is not available, it will not be added. For example, only the title of a publication may be used for further processing.
     
     This procedure was used to make the data basis on which Top2Vec works as large as possible. A tradeoff between the actual functionality and an increased data base was decided in favor of the larger data base. The document IDs are passed as an extra list, in the format in which they are received by the Top2Vec model.
     
-3. The Top2Vec model is used to cluster the publications based on their thematic orientation using the HDBSCAN method. How exactly the Top2Vec algorithm works can be found here ( [https://github.com/ddangelov/Top2Vec](https://github.com/ddangelov/Top2Vec)). Why we decided to use the Top2Vec algorithm can be found in the section about Topic2Vec:
-    
-   **Link to top2vec page**
+3. The Top2Vec model is used to cluster the publications based on their thematic orientation using the HDBSCAN method. How exactly the Top2Vec algorithm works can be found [here](https://github.com/ddangelov/Top2Vec). Why we decided to use the Top2Vec algorithm can be found in the section about [Topic2Vec](Top2Vec Procedure for topic identification).
     
 4. Create a dictionary in which the **n** surrounding publications are assigned to a publication as similar to it. The **n** can be set arbitrarily. We decided to use 8.
     
