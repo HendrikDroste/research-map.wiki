@@ -62,7 +62,8 @@ The trials were very promising:
 
 **First attempt with 15 Topic words:**
 
-![**Example of keywords of a topic group**](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/41569a82-52e9-4a2f-b37e-8828222a12f0/Untitled.png)
+
+![Screenshot_Topicwords_01](uploads/267c930973a6a95aaafb637dc70e7fd9/Screenshot_Topicwords_01.png)
 
 **Example of keywords of a topic group**
 
