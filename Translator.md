@@ -10,6 +10,12 @@ For this two different API come into question. One is DeepL from DeepL SE and th
 
 Prototypes were created and tested with both APIs. Our decision then fell to DeepL, because it has a significantly higher quality of translation compared to other translation models. According to blind tests by experts, this is up to 6x better than that of competitors such as Google Translate (2) when translating from German to English. It is true that DeepL only supports 29 languages (2020), in contrast to the 109 languages supported by Google Translate (1). However, since there are no publications in WI that cannot be translated with one of the 29 languages, this does not represent an advantage of the Google Translate API for our application.
 
+
+![Screenshot_Translator_01](uploads/ef3b87733286274dc59518420d1e0322/Screenshot_Translator_01.png)
+
+*Abb: Example of a translated document from the collection “publication_filled”*
+
+
 Sources:
 
 - (1) [https://www.allesprachen.at/blog/deepl-vs-google-translate/#:~:text=Einen%20gro%C3%9Fen%20Vorteil%20hat%20der,nicht%20mithalten%20(Stand%202022)](https://www.allesprachen.at/blog/deepl-vs-google-translate/#:~:text=Einen%20gro%C3%9Fen%20Vorteil%20hat%20der,nicht%20mithalten%20(Stand%202022)).
