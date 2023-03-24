@@ -30,5 +30,6 @@ The implementation of this feature is realized via clustering. The program is ex
     This is necessary to get easier access to them in the frontend and thus save an API call.
 
 ![Screenshot_Related_Documents](uploads/6a4173536ea187fe2326de288c787a21/Screenshot_Related_Documents.png)
+
 *Abb: Section from the database with "simular_publications"*
 
