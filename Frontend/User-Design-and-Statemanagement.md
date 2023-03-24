@@ -38,13 +38,13 @@ The bar chart represents the number of published publications of the Institute o
 
 ![emptysearch](uploads/fde4d68ab32af9e594b453d9352df16c/emptysearch.PNG)
 
-kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
+kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @fstreit 
 
 ### Search Result
 
 ![search](uploads/52439678621ce0fbaa5ff0a5c05ea1f8/search.PNG)
 
-kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
+kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @fstreit   
 
 ## Function: Publication
 
@@ -52,7 +52,7 @@ kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze
 
 ![publikationsansicht](uploads/fcbe79b207fed333ad37a497eb47a805/publikationsansicht.PNG)
 
-kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
+kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @ekuhlman  
 
 ## Function: Author
 
@@ -60,7 +60,7 @@ kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze
 
 ![autorenansicht](uploads/5b41b1c1facbc11b290a65b706311d72/autorenansicht.PNG)
 
-kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @Fabian Streit 
+kurztext einfügen, der diese ansicht aus User-Perspektive beschreib (3-4 Sätze) @ekuhlman  
 
 ## Relation of views and states
 
