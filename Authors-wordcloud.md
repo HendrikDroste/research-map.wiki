@@ -15,3 +15,6 @@ The 5 steps will be discussed in more detail below.
 2. create a long string from the existing data for the publications. This is done by following the format (**Title**, **Abstracts**, **Keywords**). If something is not available, it will not be added. For example, it may be that for a publication only the title is used for further processing.The strings are all uniformly translated into English to get a clean overall picture. Information about the translation can be found [here](Translator). 
 3. the strings per publication are now lemmatized and filtered by verbs and nouns to have only relevant and descriptive words in the word cloud. This will be done with the help of Spacy.
 4. data is transferred to the database: **FLK_Web** to the collection : **publication_wordcloud_data_author**. An example of the format is shown in the screenshot below.
+
+![Screenshot_Author_Wordcloud](uploads/36aae84cf773d585497e1af499f0e779/Screenshot_Author_Wordcloud.png)
+Example of result of pipeline in the database
