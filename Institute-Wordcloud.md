@@ -16,6 +16,5 @@ The individual steps now once again in detail:
 3. the available documents are filtered only for verbs and nouns with the help of spacy. This is to prevent the display of stop words and to improve the quality of the Wordcloud.
 4. the data is written to the Mongo DB in the database: **"FLK_Data_Lake "** Collection: **"publication_wordcloud_data "**
 
-![Extract from the database with the result of processing](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f2f56bd1-60a8-4f8e-a8c8-b1e5db974e07/Untitled.png)
-
-Extract from the database with the result of processing
+![Screenshot_Wordcloud_Data](uploads/5c978c087e338879c26366f0d1973b5a/Screenshot_Wordcloud_Data.png)
+*Abb:Extract from the database with the result of processing*
