@@ -28,5 +28,7 @@ The implementation of this feature is realized via clustering. The program is ex
 5. The data are initially stored in the database: **FLK_Web** , Collection: **data_for_related_docs**. Subsequently, this collection is sent as an additional column to the database: **FLK_Data_Lake** Collection: **publication_filled** with the object: **simular_publications**.
     
     This is necessary to get easier access to them in the frontend and thus save an API call.
-![Section from the database with “simular_publications”](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/266e2ae0-9efa-4b59-a42d-e71428d86961/Untitled.png)
+
+![Screenshot_Related_Documents](uploads/6a4173536ea187fe2326de288c787a21/Screenshot_Related_Documents.png)
+*Abb: Section from the database with "simular_publications"*
 
