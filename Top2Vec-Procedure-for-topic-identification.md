@@ -1,6 +1,6 @@
 From the beginning, the goal was to find a way to cluster texts into groups and thus to find a way to structure the texts according to topics. Ideally, to be able to derive a heading from the result. To do this, we started by building our own pipeline in which we performed lemmatization, dimension reduction and clustering manually. We experimented with K-Means , but also with hierarchical methods. These results were then meaningful, but would have little significance on a research map without identifiers, i.e. which topics were actually clustered here. In addition, the fine-tuning and adjustment would have been complicated with this solution. That's why we decided to use a much proven solution for our problem. The Topic2Vec algorithm.
 
-The exact functionality can be found in the official Topic2Vec documentation:  [https://github.com/ddangelov/Top2Vec](https://github.com/ddangelov/Top2Vec)
+The exact functionality can be found in the official Topic2Vec [documentation](https://github.com/ddangelov/Top2Vec).
 
 When choosing an appropriate embedding model, we decided to train our own using Doc2Vec.
 
