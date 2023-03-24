@@ -21,7 +21,7 @@ The implementation of this feature is realized via clustering. The program is ex
     
 3. The Top2Vec model is used to cluster the publications based on their thematic orientation using the HDBSCAN method. How exactly the Top2Vec algorithm works can be found here ( [https://github.com/ddangelov/Top2Vec](https://github.com/ddangelov/Top2Vec)). Why we decided to use the Top2Vec algorithm can be found in the section about Topic2Vec:
     
-    [Top2Vec](https://www.notion.so/Top2Vec-a8a1cbbaddbe4d0ea99d1fda9bc0c3e8).
+   **Link to top2vec page**
     
 4. Create a dictionary in which the **n** surrounding publications are assigned to a publication as similar to it. The **n** can be set arbitrarily. We decided to use 8.
     
