@@ -41,8 +41,7 @@ As a result of step 5, the data is now aggregated. In a last step, zero values a
 6. As a result of step 5, the data is now aggregated. In a last step, zero values are added to the data. This sets the line to zero if there are no publications in this year. An example of this is the excerpt below, where without this step only **optimization, evolutionary, algorithm** would be displayed.
 7. in the last step the data will be stored in the database: **FLK_Web** , Collection: **data_for_trends_with_id**.
 
-![Extracts of the results from the database](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e80f9e1b-e922-42d5-a9dc-02fe7c871406/Untitled.png)
-
+![Screenshot_Auschnitt_Trends](uploads/3593e57afaf0ff1bc641b97ed222b918/Screenshot_Auschnitt_Trends.png)
 Extracts of the results from the database
 
 **Extensions and Notes**
