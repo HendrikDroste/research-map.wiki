@@ -4,7 +4,7 @@ The outputs generated in this pipeline, serve as the basis for the presentation 
 
 The task was realized in the form of a pipeline in Python that implements all processing steps one after the other.
 
-The procedure of the pipeline can be divided into 5 steps.
+The procedure of the pipeline can be divided into 7 steps.
 
 1. loading data from the database
 2. building a common string
