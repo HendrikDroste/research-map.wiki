@@ -12,11 +12,11 @@ Prototypes were created and tested with both APIs. Our decision then fell to Dee
 
 **Procedure of the algorithm:**
 
-Data is taken from database: **FLK_Data_Lake** and the Collection: **Publication_filled**.
+Data is loaded from database: **FLK_Data_Lake** and the Collection: **Publication_filled**.
 
 At the beginning it is checked whether a language is already specified for a publication. This is indicated with an abbreviation under lang. In the example below this is **"de "**. This saves an API call for language recognition. If the language is specified and not English, it will be translated directly. If no language is specified, a language detection is executed and if language detection was successful, then "lang" is set to the detected language. And if it is not english it is translated to english accordingly.
 
-The results are loaded to the collection **"publication_filled "** in the attributes **"title_nlp "**, **"abstract_nlp "**, **"keywords_nlp "**. In addition, an attribute "translated" is added, which indicates whether the corresponding texts have been translated or whether they are the original strings. Thus a signing of so translated keywords can happen later. If the information is already in English language, they are simply taken over and the Orginaltiteln also again under the 3 attributes stored. Translated contains in this case the value **false**.
+The results are loaded to the collection **"publication_filled "** in the attributes **"title_nlp "**, **"abstract_nlp "**, **"keywords_nlp "**. In addition, an attribute **"translated"** is added, which indicates whether the corresponding texts have been translated or whether they are the original strings. Thus a signing of so translated keywords can happen later. If the information is already in English language, they are simply taken over and the Orginaltiteln also again under the 3 attributes stored. Translated contains in this case the value **false**.
 
 ![Screenshot_Translator_01](uploads/ef3b87733286274dc59518420d1e0322/Screenshot_Translator_01.png)
 
