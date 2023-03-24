@@ -43,7 +43,7 @@ As a result of step 5, the data is now aggregated. In a last step, zero values a
 
 ![Screenshot_Auschnitt_Trends](uploads/3593e57afaf0ff1bc641b97ed222b918/Screenshot_Auschnitt_Trends.png)
 
-Extracts of the results from the database
+*Abb1: Extracts of the results from the database*
 
 **Extensions and Notes**
 
@@ -66,7 +66,7 @@ The trials were very promising:
 
 ![Screenshot_Topicwords_01](uploads/267c930973a6a95aaafb637dc70e7fd9/Screenshot_Topicwords_01.png)
 
-Example of keywords of a topic
+*Abb2: Example of keywords of a topic*
 
 **Example of keywords of a topic group**
 
@@ -82,7 +82,7 @@ Advancements in Conceptual Modeling: Semantic Evaluation, Generic Pattern Specif
 
 ![Screenshot_Topic_words_02](uploads/de6ca82791717f0553960b015fe5d03a/Screenshot_Topic_words_02.png)
 
-*Abb:Example of keywords of a topic*
+*Abb3:Example of keywords of a topic*
 
 **Reply from Chat-GTP**:
 
