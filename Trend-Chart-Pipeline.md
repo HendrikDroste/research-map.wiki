@@ -63,7 +63,7 @@ The trials were very promising:
 **First attempt with 15 Topic words:**
 
 
-![Screenshot_Topicwords_01](uploads/267c930973a6a95aaafb637dc70e7fd9/Screenshot_Topicwords_01.png)
+![Screenshot_Topicwords_01](uploads/267c930973a6a95aaafb637dc70e7fd9/Screenshot_Topicwords_01.png "Example of keywords of a topic")
 
 **Example of keywords of a topic group**
 
@@ -77,7 +77,7 @@ Advancements in Conceptual Modeling: Semantic Evaluation, Generic Pattern Specif
 
 **Second try with other topic words**:
 
-![Screenshot_Topic_words_02](uploads/de6ca82791717f0553960b015fe5d03a/Screenshot_Topic_words_02.png)
+![Screenshot_Topic_words_02](uploads/de6ca82791717f0553960b015fe5d03a/Screenshot_Topic_words_02.png "Example of keywords of a topic")
 
 **Reply from Chat-GTP**:
 
