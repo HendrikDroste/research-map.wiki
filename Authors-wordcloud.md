@@ -17,4 +17,4 @@ The 5 steps will be discussed in more detail below.
 4. data is transferred to the database: **FLK_Web** to the collection : **publication_wordcloud_data_author**. An example of the format is shown in the screenshot below.
 
 ![Screenshot_Author_Wordcloud](uploads/36aae84cf773d585497e1af499f0e779/Screenshot_Author_Wordcloud.png)
-Example of result of pipeline in the database
+Example of result of the pipeline in the database
