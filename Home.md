@@ -1,7 +1,9 @@
 
 ## Preface
 The objective of the documentation of the project seminar "Interactive Research Map" is …
+
 I. To give the designers who will develop the product in the future a complete overview of the software architecture and technical implementation of the software.
+
 II. To fully explain to the lecturers, in the sense of the teaching assignment, which decisions regarding software development and project management were made in the process of product development, and to critically reflect on the decisions made.
 
 In the documentation, therefore, both the product and the product development process are documented. Based on these objectives, the documentation is structured as follows:
