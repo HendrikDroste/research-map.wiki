@@ -76,7 +76,9 @@ Answer from Chat-GTP:
 Advancements in Conceptual Modeling: Semantic Evaluation, Generic Pattern Specification, and Model Language Tools.
 
 **Second try with other topic words**:
+
 ![Screenshot_Topic_words_02](uploads/de6ca82791717f0553960b015fe5d03a/Screenshot_Topic_words_02.png)
+
 **Reply from Chat-GTP**:
 
 Long headline:
