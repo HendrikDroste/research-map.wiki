@@ -82,7 +82,7 @@ Advancements in Conceptual Modeling: Semantic Evaluation, Generic Pattern Specif
 
 ![Screenshot_Topic_words_02](uploads/de6ca82791717f0553960b015fe5d03a/Screenshot_Topic_words_02.png)
 
-Example of keywords of a topic
+*Abb:Example of keywords of a topic*
 
 **Reply from Chat-GTP**:
 
