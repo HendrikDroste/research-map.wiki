@@ -4,13 +4,13 @@ With this feature, the search should be expanded, and the user is given the oppo
 
 **Technical implementation**
 
-The implementation of this feature is realized via clustering. The program is executed as a pipeline and can be divided into 5 steps:
+The implementation of this feature is realized via clustering. The program is executed as a [pipeline](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Related_Docs_Pipeline/related_documents_pipeline.py) and can be divided into 5 steps:
 
-1. reading the data from the database
-2. creating a common string from the data
-3. creation of the Top2Vec model
-4. searching the related documents
-5. writing the results to the database
+1. [reading the data from the database](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py)
+2. [creating a common string from the data](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py)
+3. [creation of the Top2Vec model](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Related_Docs_Pipeline/related_documents_pipeline.py)
+4. [searching the related documents](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Related_Docs_Pipeline/related_documents_pipeline.py)
+5. [writing the results to the database](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py)
 
 **The steps in detail**:
 
