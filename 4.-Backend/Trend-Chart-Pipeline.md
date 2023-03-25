@@ -4,15 +4,15 @@ The outputs generated in this pipeline, serve as the basis for the presentation 
 
 The task was realized in the form of a pipeline in Python that implements all processing steps one after the other.
 
-The procedure of the pipeline can be divided into 7 steps.
+The procedure of the [pipeline](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Trends_Chart/trends_chart_pipeline.py) can be divided into 7 steps.
 
-1. loading data from the database
-2. building a common string
-3. training Top2Vec model
-4. improving results by filtering with NLTK and Jaccard comparing similarities of words
-5. aggregate data and format
-6. leveling to zero
-7. loading into the database
+1. [loading data from the database](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py)
+2. [building a common string](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py)
+3. [training Top2Vec model](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Trends_Chart/trends_chart_pipeline.py)
+4. [improving results by filtering with NLTK and Jaccard comparing similarities of words](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Trends_Chart/trends_chart_pipeline.py)
+5. [aggregate data and format](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Trends_Chart/trends_chart_pipeline.py)
+6. [leveling to zero](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Trends_Chart/trends_chart_pipeline.py)
+7. [loading into the database](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py)
 
 The individual steps now in detail:
 
