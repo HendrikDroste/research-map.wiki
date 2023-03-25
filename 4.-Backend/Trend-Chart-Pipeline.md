@@ -22,7 +22,7 @@ The individual steps now in detail:
     
     This procedure was used to make the data basis on which Top2Vec works as large as possible. A tradeoff between the actual functionality and an increased data base was decided in favor of the larger data base. The document IDs are passed as an extra list, in the format in which they are received by the Top2Vec model.
     
-3. the Top2Vec model is used to cluster the publications based on their thematic orientation using the HDBSCAN method. How exactly the Top2Vec algorithm works can be found [here]( https://github.com/ddangelov/Top2Vec). Why we decided to use the Top2Vec algorithm can be found in the section about [Topic2Vec]("Top2Vec Procedure for topic identification").
+3. the Top2Vec model is used to cluster the publications based on their thematic orientation using the HDBSCAN method. How exactly the Top2Vec algorithm works can be found [here]( https://github.com/ddangelov/Top2Vec). Why we decided to use the Top2Vec algorithm can be found in the section about [Topic2Vec](Top2Vec Procedure for topic identification).
 After the topics have been clustered by Top2Vec, this step prepares the data for later mapping. There are two steps that are taken:
     1. filtering of stop words.
         
