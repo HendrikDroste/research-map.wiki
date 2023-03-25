@@ -11,6 +11,7 @@ For this two different API come into question. One is DeepL from DeepL SE and th
 Prototypes were created and tested with both APIs. Our decision then fell to DeepL, because it has a significantly higher quality of translation compared to other translation models. According to blind tests by experts, this is up to 6x better than that of competitors such as Google Translate (1) when translating from German to English. It is true that DeepL only supports 29 languages (2020), in contrast to the 109 languages supported by Google Translate (2). However, since there are no publications in WI that cannot be translated with one of the 29 languages, this does not represent an advantage of the Google Translate API for our application.
 
 **Procedure of the algorithm:**
+
 [Click here for the file](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Translator/translator.py)
 
 Data is loaded from database: **FLK_Data_Lake** and the Collection: **Publication_filled**.
