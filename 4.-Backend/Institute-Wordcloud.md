@@ -8,6 +8,7 @@ The optimal solution seemed to us to make a Wordcloud for the entire institute, 
 2. build string per publication
 3. cleaning of the string
 4. export to database
+5. preperation for the frontend
 
 The individual steps now once again in detail:
 
@@ -15,6 +16,9 @@ The individual steps now once again in detail:
 2. create a long string from the existing data of the publications. This is done by following the format (**Title**, **Abstracts**, **Keywords**). If something is not available, it will not be added. For example, for a publication, only the title may be used for further processing.
 3. the available documents are filtered only for verbs and nouns with the help of spacy. This is to prevent the display of stop words and to improve the quality of the Wordcloud.
 4. the data is written to the Mongo DB in the database: **"FLK_Data_Lake "** Collection: **"publication_wordcloud_data "**
+5.Since all publications of the institute are now processed, the data for the Wordcloud Topic View can be processed accordingly for the wordcloud_maincomponent frontend component. The processing of all publications is done in the backend, because the calculation of all publications in the frontend is not reasonable for the client. The Topic Overview Chart only changes when the chart is opened, as it only needs to be rendered once at the beginning, so a single database fetch is sufficient.
+
+The count_words function gets a list of dictionaries, where each dictionary contains a key "data_for_wordcloud". The function counts the occurrences of each word in the string and returns a list of dictionaries, where each dictionary contains a key "text" with one word and a key "size" with the number of occurrences. This dictionary is added to a collection called "wordcloud_institute". If the collection already exists, it will be emptied before inserting the new data.(file: wordcloud_dataformat)
 
 ![Screenshot_Wordcloud_Data](uploads/5c978c087e338879c26366f0d1973b5a/Screenshot_Wordcloud_Data.png)
 
