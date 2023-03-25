@@ -18,4 +18,4 @@ The individual steps now once again in detail:
 
 ![Screenshot_Wordcloud_Data](uploads/5c978c087e338879c26366f0d1973b5a/Screenshot_Wordcloud_Data.png)
 
-*Abb: Extract from the database with the result of processing*
+*Fig. Extract from the database with the result of processing*
