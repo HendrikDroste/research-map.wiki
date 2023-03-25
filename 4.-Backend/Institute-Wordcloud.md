@@ -1,6 +1,7 @@
 The aim was to find a clear method of presenting the topics researched by the institute. The graphic should offer an added value for all users and help to find an entry point to the research.
 
 The optimal solution seemed to us to make a Wordcloud for the entire institute, which is composed of the individual subject areas. For this purpose, all publications available for the institute were collected and analyzed.
+The implementation is executed in a Python pipeline, in which the individual data processing steps are executed one after the other. [Click here for the pipeline](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/Wordcloud_Pipeline/wordcloud_pipeline.py)
 
 **Implementation:**
 
