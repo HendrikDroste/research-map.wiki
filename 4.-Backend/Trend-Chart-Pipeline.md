@@ -16,13 +16,13 @@ The procedure of the pipeline can be divided into 7 steps.
 
 The individual steps now in detail:
 
-1. read in the data from the database **"FLK_Data_Lake "** and the collection "**publication_filled "**. Only the columns that are needed for processing: "**id "**, **"title_nlp "**, **"keywords_nlp "**, **"abstract_nlp", "publYear "** are read in. The strings in the columns ending with **"_nlp "** were all translated uniformly into English beforehand. For more information, see the Translator [page](). The implementation of the database access is [here](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py).    
+1. read in the data from the database **"FLK_Data_Lake "** and the collection "**publication_filled "**. Only the columns that are needed for processing: "**id "**, **"title_nlp "**, **"keywords_nlp "**, **"abstract_nlp", "publYear "** are read in. The strings in the columns ending with **"_nlp "** were all translated uniformly into English beforehand. For more information, see the Translator [page](Translator). The implementation of the database access is [here](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py).    
     
 2. create one long string from the existing data about the publications. This is done by following the format (**Title**, **Abstracts**, **Keywords**). If something is not available, it will not be added. For example, only the title of a publication may be used for further processing.
     
     This procedure was used to make the data basis on which Top2Vec works as large as possible. A tradeoff between the actual functionality and an increased data base was decided in favor of the larger data base. The document IDs are passed as an extra list, in the format in which they are received by the Top2Vec model.
     
-3. the Top2Vec model is used to cluster the publications based on their thematic orientation using the HDBSCAN method. How exactly the Top2Vec algorithm works can be found [here]( https://github.com/ddangelov/Top2Vec). Why we decided to use the Top2Vec algorithm can be found in the section about Topic2Vec:**Link to Top2Vec Page**.
+3. the Top2Vec model is used to cluster the publications based on their thematic orientation using the HDBSCAN method. How exactly the Top2Vec algorithm works can be found [here]( https://github.com/ddangelov/Top2Vec). Why we decided to use the Top2Vec algorithm can be found in the section about [Topic2Vec](Top2Vec Procedure for topic identification).
 After the topics have been clustered by Top2Vec, this step prepares the data for later mapping. There are two steps that are taken:
     1. filtering of stop words.
         
