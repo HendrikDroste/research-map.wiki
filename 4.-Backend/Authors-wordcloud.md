@@ -11,7 +11,7 @@ The pipeline consists of 5 steps for this purpose:
 
 The 5 steps will be discussed in more detail below.
 
-1. the data are loaded from the databank: **FLK_Web** from the collection: **persons**. In this collection, each person is already assigned its publications with the corresponding attributes.The implementation of the database access is [here](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py)    
+1. the data are loaded from the databank: **FLK_Web** from the collection: **persons**. In this collection, each person is already assigned its publications with the corresponding attributes.The implementation of the database access is [here](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py).    
 2. create a long string from the existing data for the publications. This is done by following the format (**Title**, **Abstracts**, **Keywords**). If something is not available, it will not be added. For example, it may be that for a publication only the title is used for further processing.The strings are all uniformly translated into English to get a clean overall picture. Information about the translation can be found [here](Translator). 
 3. the strings per publication are now lemmatized and filtered by verbs and nouns to have only relevant and descriptive words in the word cloud. This will be done with the help of Spacy.
 4. data is transferred to the database: **FLK_Web** to the collection : **publication_wordcloud_data_author**. An example of the format is shown in the screenshot below.
