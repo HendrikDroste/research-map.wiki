@@ -20,7 +20,7 @@ The results are loaded to the collection **"publication_filled "** in the attrib
 
 ![Screenshot_Translator_01](uploads/ef3b87733286274dc59518420d1e0322/Screenshot_Translator_01.png)
 
-*fig: Example of a translated document from the collection “publication_filled”*
+*Fig. Example of a translated document from the collection “publication_filled”*
 
 
 Sources:
