@@ -14,7 +14,7 @@ The implementation of this feature is realized via clustering. The program is ex
 
 **The steps in detail**:
 
-1. Reading the data from the database **"FLK_Data_Lake "** and the collection "**publication_filled "**. Only the columns that are needed for processing : "**id "**, **"title_nlp "**, **"keywords_nlp "**, **"abstract_nlp", "publYear "** are read in. The strings in the columns ending with **"_nlp "** have all been translated uniformly into English beforehand. For more information, see the [Translator page](Translator).
+1. Reading the data from the database **"FLK_Data_Lake "** and the collection "**publication_filled "**. Only the columns that are needed for processing : "**id "**, **"title_nlp "**, **"keywords_nlp "**, **"abstract_nlp", "publYear "** are read in. The strings in the columns ending with **"_nlp "** have all been translated uniformly into English beforehand. For more information, see the [Translator page](Translator). The implementation of the database access is [here](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/Data_Prep_Pipeline/pipeline_helper.py).    
 2. Create one long string from the existing data on publications. This is done by following the format (**Title**, **Abstracts**, **Keywords**). If something is not available, it will not be added. For example, only the title of a publication may be used for further processing.
     
     This procedure was used to make the data basis on which Top2Vec works as large as possible. A tradeoff between the actual functionality and an increased data base was decided in favor of the larger data base. The document IDs are passed as an extra list, in the format in which they are received by the Top2Vec model.
