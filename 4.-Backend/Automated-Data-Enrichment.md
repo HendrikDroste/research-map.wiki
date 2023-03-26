@@ -8,7 +8,7 @@ The pipeline is positioned to enrich data and enable further operations on it. T
 
 1. Identifying new data by comparing the existing data in the MongoDB collections (filled data is in the collection `publication_filled`)
 2. Executing the data filling pipeline (the central part of the enrichment process) combines web scraping and Scopus API to fill in missing data.
-3. Processing the enriched data through preprocessing and translation pipelines.
+3. Processing the enriched data through preprocessing and translation pipelines (see respective wiki articles)
 4. Saving the final processed data.
 
 ## **Data Filling Pipeline**
