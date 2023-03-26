@@ -47,7 +47,7 @@ After obtaining the new data through Scopus API or web scraping, it is aggregate
 
 ### **Conclusion**
 
-The pipeline yields very good results. We were able to increase the number of publications with keywords by about 87% and almost doubled the number of publications with abstracts (an increase of about 99%). For DOI numbers, we achieved an increase of almost 54%. Below you can see some statistics about the results. It should be noted that our program is particularly successful with recent publications (see Figure). This may be due to the fact that researchers at the university have taken better care of the data in the latter years. The temporal course of the available data also supports this thesis. More and more recent publications already have an abstract or keywords.
+The pipeline yields outstanding results. We were able to increase the number of publications with keywords by about 87% and almost doubled the number of publications with abstracts (an increase of about 99%). For DOI numbers, we achieved an increase of nearly 54%. Below you can see some statistics about the results. It should be noted that our program is particularly successful with recent publications (see Figure). This may be due to the fact that researchers at the university have taken better care of the data in the latter years. The temporal course of the available data also supports this thesis. More and more recent publications already have an abstract or keywords.
 
 |  | Reference data | Filled data | Change (absolute) | Change (in %) |
 |--|----------------|-------------|-------------------|---------------|
@@ -63,9 +63,9 @@ _Table: Pipeline statistics_
 
 A lot of time was invested in this pipeline to keep it as maintainable as possible later on. Especially with the web scraper, it can come to errors in the future because the scraped pages could change, and then the individual commands must be adapted. The implementations of the scraper can be found here (link xx). In this directory, you can also find the abstract scraper. You have to implement this interface if you want to implement another scraper. In the lucky case that the data is trackable in a JSON file, you can stick to the IEEE implementation because this was the case there.
 
-There is no need for changes on the part of Scopus API. However, more fields could be imported if desired. These would then have to be adapted to the Scopus script. However, this should only be done after prior analysis and testing, as it can happen that one encounters unforeseen problems and information is not consistently delivered by Scopus (this was the case, for example, with the abstracts).
+There is no need for changes on the part of Scopus API. However, more fields could be imported if desired. These would then have to be adapted to the Scopus script. However, this should only be done after initial analysis and testing, as one may encounter unforeseen problems and information is not consistently delivered by Scopus (this was the case, for example, with the abstracts).
 
-* Script [`Publication_Filler.py`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/main/Data_Prep_Pipeline/Research_Scraper/Research_Scraper_Code/Publication_Filler.py) controls the complete pipeline
+* Script [`Publication_Filler.py`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/main/Data_Prep_Pipeline/Research_Scraper/Research_Scraper_Code/Publication_Filler.py) controls the complete pipeline.
   * Method `retrieve_information_for_publication` triggers the filling for a publication.
 * Script [`Scopus_FLK_Wrapper.py`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/main/Data_Prep_Pipeline/Research_Scraper/Research_Scraper_Code/Scopus_FLK_Wrapper.py) contains the Scopus-related code
   * Method `search_single_publication_on_scopus_final` controls the enrichment with Scopus
