@@ -65,7 +65,7 @@ A lot of time was invested in this pipeline to keep it as maintainable as possib
 
 There is no need for changes on the part of Scopus API. However, more fields could be imported if desired. These would then have to be adapted to the Scopus script. However, this should only be done after prior analysis and testing, as it can happen that one encounters unforeseen problems and information is not consistently delivered by Scopus (this was the case, for example, with the abstracts).
 
-* Script [`Publication_Filler`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/main/Data_Prep_Pipeline/Research_Scraper/Research_Scraper_Code/Publication_Filler.py) controls the complete pipeline
+* Script [`Publication_Filler.py`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/main/Data_Prep_Pipeline/Research_Scraper/Research_Scraper_Code/Publication_Filler.py) controls the complete pipeline
   * Method `retrieve_information_for_publication` triggers the filling for a publication.
 * Script [`Scopus_FLK_Wrapper.py`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/main/Data_Prep_Pipeline/Research_Scraper/Research_Scraper_Code/Scopus_FLK_Wrapper.py) contains the Scopus-related code
   * Method `search_single_publication_on_scopus_final` controls the enrichment with Scopus
