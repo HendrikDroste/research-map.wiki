@@ -4,4 +4,22 @@ Structure of Components:
 - index
     - header
     - content
-        - tabs 
+        - tabs
+        - tabscontent
+            - startingpage
+                - dashboard
+                - startingpagegraph 
+            - selectchart
+                - structure_IS_department-sunburst
+                - topic-network
+                - topic_trends-linechart
+                - d3wordloud
+                - research_output-barchart  
+            - publications
+                - publicationSnippet
+                - articlesPreview  
+            - author
+                - articlesPreview
+                - wordcloud
+                - coauthorNetwork
+            - search
