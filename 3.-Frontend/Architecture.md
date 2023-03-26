@@ -1,25 +1,26 @@
-This chapter aims to give a brief overview over the hiearchy of all components. Furthermore, for each component used, the respective API routes for the component are documented in parentheses.
+This chapter aims to overview the hierarchy of all components briefly. Furthermore, the respective API routes are documented in parentheses for each component used.
 
 Structure of Components:
+
 - index
-    - header
-    - content
-        - tabs
-        - tabscontent
-            - startingpage
-                - dashboard
-                - startingpagegraph 
-            - selectchart
-                - structure_IS_department-sunburst
-                - topic-network
-                - topic_trends-linechart
-                - d3wordloud
-                - research_output-barchart  
-            - publications
-                - publicationSnippet
-                - articlesPreview  
-            - author
-                - articlesPreview
-                - wordcloud
-                - coauthorNetwork
-            - search
+  - header
+  - content
+    - tabs
+    - tabscontent
+      - startingpage
+        - dashboard
+        - startingpagegraph
+      - selectchart
+        - structure_IS_department-sunburst
+        - topic-network
+        - topic_trends-linechart
+        - d3wordloud
+        - research_output-barchart
+      - publications
+        - publicationSnippet
+        - articlesPreview
+      - author
+        - articlesPreview
+        - wordcloud
+        - coauthorNetwork
+      - search
