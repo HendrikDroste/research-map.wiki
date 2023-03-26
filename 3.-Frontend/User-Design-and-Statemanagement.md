@@ -7,6 +7,7 @@ The interactive researchmap offers different views that are related to the four 
 ![sunburst](uploads/c7afc733d329782f3377a735f75bffe0/sunburst.PNG)
 
 The sunburst chart shows the publications sorted by chairs at the top level. After the chair level, the publications are assigned to the professors. On the next level, the publications are categorized by year. On the lowest level the publications can be selected by clicking on them. Then a publication tab appears in which the publications are displayed.
+
 It’s purpose is to give the user the option to explore the whole IS institute. The user can explore each research chair by seeing persons publishing at this chair. Additionally, each publication published at a chair can be explored.
 
 ### Topic Network
@@ -14,6 +15,7 @@ It’s purpose is to give the user the option to explore the whole IS institute.
 ![network](uploads/32bea6c59a4f64b332199b2af5f8a8e3/network.PNG)
 
 The network chart shows research topics in information systems and their connections. Similar topics are displayed close to each other. By clicking on a topic, this topic will be searched in the search tab to find publications belonging to this topic.
+
 It’s main purpose is to give the user the option to explore every topic and connections between these topics by scrolling through the network. It is mainly an explorative chart, especially useful for people who don’t know what the IS department is researching.
 
 ### Topic Trends
@@ -21,6 +23,7 @@ It’s main purpose is to give the user the option to explore every topic and co
 ![trends](uploads/7099e8a64c3321bc541aae43ebe3a6f8/trends.PNG)
 
 The linechart shows the number of publications per year on selected topics. A topic consists of three related keywords. Up to three topics can be displayed in the chart at the same time using the drop-down menus, showing the trend of the topics over the years. If a datapoint is clicked, the corresponding publications are revealed.
+
 It’s purpose is to give the user the option to explore different topics the IS institute is researching, and seeing the popularity of these topics over time. 
 
 ### Topic Overview
@@ -34,6 +37,7 @@ The wordcloud represents an overview of the institute's activities. The more fre
 ![researchoutput](uploads/63269f31bffc1912f9fac6bcafa5541e/researchoutput.PNG)
 
 The bar chart represents the number of published publications of the Institute of Information Systems per year. The number of publications per year is broken down for each chair individually.
+
 It’s purpose is therefore to give the user a quick overview of the research activity and the chairs which are publishing the most.
 
 ## Function: Search
