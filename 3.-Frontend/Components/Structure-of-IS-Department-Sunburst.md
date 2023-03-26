@@ -12,11 +12,11 @@ The sunburst chart is shown in the browse charts section of the website.
 
 The following three components are used for the Structure of IS Department Sunburst..
 
-- `structure_IS_department-sunburst.tsx`
+- [`structure_IS_department-sunburst.tsx`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/frontend/next-flk/pages/components/index/tab_charts/structure_IS_department-sunburst/structure_IS_department-sunburst.tsx)
     - implementation of the sunburst component
-- `publicationContextSetter.tsx`
+- [`publicationContextSetter.tsx`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/frontend/next-flk/pages/components/index/tab_charts/structure_IS_department-sunburst/publicationContextSetter.tsx)
     - used to save the clicked publication and show the user this publication in the publication tab.
-- `sunburstchart.tsx`
+- [`sunburstchart.tsx`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/frontend/next-flk/pages/components/index/tab_charts/structure_IS_department-sunburst/sunburstchart.tsx)
     - fill sunburst component with data to create React component, which is imported in the Chart Section of the website
 
 ## structure_IS_department-sunburst.tsx
