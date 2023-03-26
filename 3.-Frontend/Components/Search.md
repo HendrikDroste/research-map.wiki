@@ -182,7 +182,7 @@ This data is then mapped into the searchrecommendation component.
 
 ********Used api route********
 
-/api/searchrec/authorrec
+/api/searchrec/themerec
 
 ********************************************List of sub components********************************************
 
