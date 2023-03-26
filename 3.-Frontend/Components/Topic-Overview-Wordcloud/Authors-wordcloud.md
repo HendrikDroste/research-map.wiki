@@ -34,13 +34,7 @@ Starting from the most current year, additional years are considered when moving
 
 To display an author's wordcloud, data for an author is received via an API route. The data is taken from FLK_Web from the publication_wordcloud_data_author table. This data can be found in api/wcloudauthor. How this data is preprocessed is explained in the *Backend Wordcloud* section.
 
-## **Sub-components**
-wordcloud_author_slider.tsx
-wordcloud_maincomponent.tsx
-
-# Wordcloud author slider
-
-## Introduction
+## Subcomponent: Wordcloud author slider
 
 This sub-component provides a customized slider to the *Wordcloud Author*. This component provides an interactive way for users to filter the data displayed in the Wordcloud_author component based on the year range.
 
