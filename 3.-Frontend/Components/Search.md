@@ -1,6 +1,6 @@
 # Introduction
 
-The search is based upon the meilisearch searchindex. The creation of aformentioned index is explained in the page x (@Hendrik Droste bitte hier passende Meili seite einfügen). For the implementation of an easy to use and intuitive search UI the open source UI library react instant search hooks created by algolia is used.
+The search is based upon the meilisearch searchindex. The creation of aformentioned index is explained in the page [Meilisearch](4. Backend/Meilisearch). For the implementation of an easy to use and intuitive search UI the open source UI library react instant search hooks created by algolia is used.
 
 <aside>
 💡 [https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/react-hooks/](https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/react-hooks/)
