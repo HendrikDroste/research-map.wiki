@@ -24,3 +24,15 @@ Structure of Components:
         - wordcloud
         - coauthorNetwork
       - search
+        - search
+        - hit
+        - filter
+        - noresults
+        - emptyquery
+        - noresultsboundary
+        - emptyqueryboundary
+        - authorrec(/api/searchrec/authorrec)
+        - themerec(/api/searchrec/themerec)
+        - topicrec(/api/searchrec/topicrec)
+        - searchrecommendation
+    
