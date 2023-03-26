@@ -44,7 +44,7 @@ The data used for the Topic Trends linechart is taken from the *FLK_Web* from th
 
 The data is a json file consisting of an Object for each year.  Each year then has sub-objects named “*keywords*” for every topic choosable in the dropdown menu. These topic objects hold information on the number of publications published under this topic in the year named “*count*”, and an array with every article id corresponding to this year and topic, so that all publications can be displayed below the chart.
 
-For more information on how the data is generated, see [Backend Trend Chart Pipeline](Trend-Chart-Pipeline.md)
+For more information on how the data is generated, see [Backend Trend Chart Pipeline](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/wikis/4.-Backend/Trend-Chart-Pipeline)
 
 To understand the structure of the data, see the following:
 
