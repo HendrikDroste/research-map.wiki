@@ -37,3 +37,22 @@ To display an author's wordcloud, data for an author is received via an API rout
 ## **Sub-components**
 wordcloud_author_slider.tsx
 wordcloud_maincomponent.tsx
+
+# Wordcloud author slider
+
+## Introduction
+
+This sub-component provides a customized slider to the *Wordcloud Author*. This component provides an interactive way for users to filter the data displayed in the Wordcloud_author component based on the year range.
+
+## Technical explanations
+
+The component takes the minimum and maximum values for the slider range, as well as a callback function onChange that is called when the user changes the slider value.
+
+For creating the slider, the material UI library is used.
+
+> https://mui.com/material-ui/react-slider/
+> 
+
+The slider has been customized to meet the needs of the Wordcloud author. To provide a clean view, the intermediate years have been omitted. The marks variable is an array of objects that define the tick marks on the slider track. The defaultValue statement sets the initial value of the slider to the maximum year. The intermediate years are indicated by the tooltip when the slider is moved. Furthermore, this slider is inverted so that the colored marker matches the purpose.
+
+The callback function onChangeCommitted is called when the user releases the pointer after dragging it. It passes the new value to the onChange function, which updates the state of the parent wordcloud author component.
