@@ -11,7 +11,6 @@ Structure of Components:
                 - startingpagegraph 
             - selectchart
                 - structure_IS_department-sunburst
-                - sfa
                 - topic-network
                 - topic_trends-linechart
                 - d3wordloud
