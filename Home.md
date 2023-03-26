@@ -11,8 +11,6 @@ II. To fully explain to the lecturers, in the sense of the teaching assignment, 
 
 In the documentation, therefore, both the product and the product development process are documented. Based on these objectives, the documentation is structured as follows:
 
-##### HIER SPÄTER LINKS EINFÜGEN
-
 
 <details><summary>1. Introduction</summary>
 
