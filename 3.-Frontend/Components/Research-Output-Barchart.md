@@ -10,9 +10,9 @@ The barchart is shown in the browse charts section of the website.
 
 The following two components are used for the Research Output Barchart.
 
-- `research_output-barchart.tsx`
+- [`research_output-barchart.tsx`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/frontend/next-flk/pages/components/index/tab_charts/research_output-barchart/research_output-barchart.tsx)
     - implementation of the barchart component
-- `barchart.tsx`
+- [`barchart.tsx`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/frontend/next-flk/pages/components/index/tab_charts/research_output-barchart/barchart.tsx)
     - fill  component with data to create React component, which is imported in the Chart Section of the website
 
 ## research_output-barchart.tsx
