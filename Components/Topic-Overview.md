@@ -25,7 +25,7 @@ The wordcloud component uses the *d3-cloud* module to create the wordcloud.
 > [https://www.npmjs.com/package/d3-cloud](https://www.npmjs.com/package/d3-cloud)
 > 
 
-The d3-cloud was adapted and extended to the needs of the project. To provide interactivity for the user, the following functions serve: Hovering, seaching and resizing.
+The d3-cloud was adapted and extended to the needs of the project. To provide interactivity for the user, the following functions serve: Hovering, searching and resizing.
 
 - *Hover*: When a word is touched with the mouse, this word becomes larger. As soon as the mouse pointer is no longer touching this word, the original size is displayed.
 - search: If a word is clicked, it will be forwarded to the **Search** tab and searched for this word.
