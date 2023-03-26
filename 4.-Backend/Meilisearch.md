@@ -9,9 +9,9 @@ The script [set_up_search](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-r
 5. Add documents to new search index
 6. Set sortable and filterable attributes
 
-While Meilisearch can perform asynchronous tasks, we created the function `wait_for_execution` to synchronize the task. This is done because for some tasks, it is necessary that the previous task has been finished. For example, it is necessary that all documents have been added to the index before the sortable and filterable attributes are set.
+While Meilisearch can perform asynchronous tasks, we created the function `wait_for_execution` to synchronize the task. This is done because, for some tasks, it is necessary that the previous task has been finished. For example, it is necessary that all documents have been added to the index before the sortable and filterable attributes are set.
 
 Sources:\
-[https://github.com/meilisearch/meilisearch/blob/main/assets/logo.svg](https://github.com/meilisearch/meilisearch/blob/main/assets/logo.svg) \
-[https://brandfolder.com/mongodb/presskit#!asset/9qktttk4thjb7345xr6fk5rh](https://brandfolder.com/mongodb/presskit#!asset/9qktttk4thjb7345xr6fk5rh) \
-[https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg](https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg)
+https://github.com/meilisearch/meilisearch/blob/main/assets/logo.svg \
+https://brandfolder.com/mongodb/presskit#!asset/9qktttk4thjb7345xr6fk5rh \
+https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg
