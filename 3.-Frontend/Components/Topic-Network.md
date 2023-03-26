@@ -12,9 +12,9 @@ For information about the coauthor network, see coauther_network.
 
 The following two components are used for the Topic Network Chart.
 
-- `topic-network.tsx`
+- [`topic-network.tsx`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/frontend/next-flk/pages/components/index/tab_charts/topic-network/topic-network.tsx)
     - implementation of the network component
-- `networkchart.tsx`
+- [`networkchart.tsx`](https://zivgitlab.uni-muenster.de/ml-de/teaching/ps-research-map/-/blob/develop/frontend/next-flk/pages/components/index/tab_charts/topic-network/networkchart.tsx)
     - fill network component with data to create React component, which is imported in the Chart Section of the website
 
 ## topic-network.tsx
