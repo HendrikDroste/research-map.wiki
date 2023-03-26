@@ -1,10 +1,10 @@
 # Introduction
 
-The sunburst chart shows the publications sorted by chairs at the top level. After the chair level, the publications are assigned to the professors. On the next level, the publications are categorized by year. On the lowest level, the publications can be selected by clicking on them. Then a publication tab appears in which the publications are displayed.
+The sunburst chart shows the publications sorted by chairs at the top level. After the chair level, the publications are assigned to the professors. On the next level, the publications are categorized by year. The publications can be selected on the lowest level by clicking on them. Then a publication tab appears in which the publications are displayed.
 
-Its purpose is to give the user the option to explore the whole IS institute. The user can explore each research chair by seeing persons publishing at this chair. Additionally, each publication published at a chair can be explored.
+Its purpose is to allow the user to explore the whole IS institute. The user can explore each research chair by seeing persons publishing at this chair. Additionally, each publication published at a chair can be explored.
 
-Therefore, the IS institute can be explored by seeing which chair publishes the most and by further clicking through the different chairs and persons.
+Therefore, the IS institute can be explored by seeing which chair publishes the most and clicking through the different chairs and persons.
 
 The sunburst chart is shown in the browse charts section of the website.
 
@@ -35,19 +35,19 @@ The sunburst component is an adaption of this zoomable sunburst implementation.
 
 Basic Functionality:
 
-The dataset is modified by d3’s hierarchy method and partition method, which calculate the size and position of all arc elements. Then an arc generator is used, to draw each sunburst part element. The clicked function recalculates the position of each sunburst element, to only show its children elements when this element is clicked.
+The dataset is modified by d3’s hierarchy and partition methods, which calculate the size and position of all arc elements. Then an arc generator is used to draw each sunburst part element. The clicked function recalculates the position of each sunburst element only to show its children elements when this element is clicked.
 
-This zoomable sunburst implementation was adapted and extended to fit the project. To especially provide interactivity for the user, the following functions were added: Hovering the tooltip, searching the publications and resizing the chart accordingly.
+This zoomable sunburst implementation was adapted and extended to fit the project. To especially provide interactivity for the user, the following functions were added: Hovering the tooltip, searching the publications, and resizing the chart accordingly.
 
-- _Hover Tooltip_: When the user hovers over a sunburst part, a tooltip is displayed showing the user the full name of this chair, person, or publication. The tooltip is removed, if the sunburst part no longer hovers over.
+- _Hover Tooltip_: When the user hovers over a sunburst part, a tooltip shows the user the full name of this chair, person, or publication. The tooltip is removed if the sunburst part no longer hovers over.
 - _Search Publications_: If a publication on the last level is clicked, this publication will be shown in the publications tab. For this functionality, the `publicationContextSetter` component is used.
-- _Resize_: To update the height and width of the chart according to the size of its parent element, the _useResizeObserver_ function is used. This function listens for changes in the dimensions of the parent element, and updates the width and height of the chart svg element. The chart is redrawn with new dimensions if the size changes.
+- _Resize_: To update the chart's height and width according to its parent element's size, the _useResizeObserver_ function is used. This function listens for changes in the dimensions of the parent element and updates the width and height of the chart svg element. The chart is redrawn with new dimensions if the size changes.
 
 ## publicationContextSetter.tsx
 
-This component is a helper component used to implement the switch from the charts tab to the publication tab, where the clicked publication then is displayed.
+This component is a helper component used to implement the switch from the charts tab to the publication tab, where the clicked publication is then displayed.
 
-Therefore, in this component, the id of the clicked publication is saved and the current tab is set to publications so that the user now sees the publications tab with the information of the clicked publication displayed.
+Therefore, in this component, the id of the clicked publication is saved, and the current tab is set to publications so that the user now sees the publications tab with the information of the clicked publication displayed.
 
 ## sunburstchart.tsx
 
@@ -57,9 +57,9 @@ The `structure_IS_department-sunburst` component is then further used by the `su
 
 The data used for the Structure Sunburst is taken from the _FLK_Web_ from the _inst_wi_hrchy_ table.
 
-It is a hierarchical json file representing the structure of the research of the institute.
+It is a hierarchical json file representing the structure of the institute's research.
 
-On the top level all chairs are listed. On the second level, each person is listed below their corresponding chair. The third level consists of the years, in which each person published an article. The last level assigns to each year the publications of each person.
+On the top level, all chairs are listed. On the second level, each person is listed below their corresponding chair. The third level consists of the years each person published an article. The last level assigns to each year the publications of each person.
 
 The size of each sunburst part is defined by the number of publications lying on the lowest level under this sunburst part.
 
