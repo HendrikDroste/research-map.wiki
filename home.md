@@ -53,7 +53,6 @@ In the documentation, therefore, both the product and the product development pr
 </details>
 [4.2. Automated Data Enrichment](/4.-Backend/4.2.-Automated-Data-Enrichment)  
 <details><summary>4.3. Data Science</summary>
-
 [4.3.1. Translator](/4.-Backend/4.3.-Data-Science/4.3.1.-Translator)  
 [4.3.2. Top2Vec Procedure for topic identification](/4.-Backend/4.3.-Data-Science/4.3.2.-Top2Vec-Procedure-for-topic-identification)  
 [4.3.3. Trend Chart Pipeline](/4.-Backend/4.3.-Data-Science/4.3.3.-Trend-Chart-Pipeline)  
