@@ -10,17 +10,20 @@
     1. [User Design and Statemanagement](3.-Frontend/3.1.-User-Design-and-Statemanagement)
     2. [Component Hierarchy](/3.-Frontend/3.2.-Component-Hierarchy)
     3. Components
-       1. [Structure of IS Department Sunburst](/3.-Frontend/3.3.-Components/3.3.1.-Structure-of-IS-Department-Sunburst)
-       2. [Topic Network](/3.-Frontend/3.3.-Components/3.3.2.-Topic-Network)
-       3. [Topic Trends Linechart](/3.-Frontend/3.3.-Components/3.3.3.-Topic-Trends-Linechart)
-       4. [Topic Overview Wordcloud](/3.-Frontend/3.3.-Components/3.3.4.-Topic-Overview-Wordcloud)
-       5. [Research Output Bar Chart](/3.-Frontend/3.3.-Components/3.3.5.-Research-Output-Bar-Chart)
-       6. [Co Author Network](/3.-Frontend/3.3.-Components/3.3.6.-Co-Author-Network)
-       7. [Authors wordcloud](/3.-Frontend/3.3.-Components/3.3.7.-Authors-wordcloud)
-       8. [Search](/3.-Frontend/3.3.-Components/3.3.8.-Search)
-    4. Frontend Data
-        1. [API routes](/3.-Frontend/3.4.-Frontend-Data/3.4.1.-API-routes)
-        2. [Database connection](/3.-Frontend/3.4.-Frontend-Data/3.4.2.-Database-connection)
+       1. [Introduction](/3.-Frontend/3.3.-Components/3.3.1.-Introduction)
+       2. [Component Tree](/3.-Frontend/3.3.-Components/3.3.2.-Component-Tree)
+       3. [Search](/3.-Frontend/3.3.-Components/3.3.3.-Search)
+    4. Graphs
+       1. [Structure of IS Department Sunburst](/3.-Frontend/3.4.-Graphs/3.4.1.-Structure-of-IS-Department-Sunburst)
+       2. [Topic Network](/3.-Frontend/3.4.-Graphs/3.4.2.-Topic-Network)
+       3. [Topic Trends Linechart](/3.-Frontend/3.4.-Graphs/3.4.3.-Topic-Trends-Linechart)
+       4. [Topic Overview Wordcloud](/3.-Frontend/3.4.-Graphs/3.4.4.-Topic-Overview-Wordcloud)
+       5. [Research Output Bar Chart](/3.-Frontend/3.4.-Graphs/3.4.5.-Research-Output-Bar-Chart)
+       6. [Co Author Network](/3.-Frontend/3.4.-Graphs/3.4.6.-Co-Author-Network)
+       7. [Authors wordcloud](/3.-Frontend/3.4.-Graphs/3.4.7.-Authors-wordcloud)
+    5. Frontend Data
+        1. [API routes](/3.-Frontend/3.5.-Frontend-Data/3.5.1.-API-routes)
+        2. [Database connection](/3.-Frontend/3.5.-Frontend-Data/3.5.2.-Database-connection)
 4. **Backend**
     1. Backend Data
         1. [MongoDB](/4.-Backend/4.1.-Backend-Data/4.1.1.-MongoDB)
@@ -42,5 +45,4 @@
     1. [Reflection of the project goals](/5.-Reflection/5.1.-Reflection-of-the-project-goals)
     2. [Reflection of the project procedures](/5.-Reflection/5.2.-Reflection-of-the-project-procedures)
     3. [Next steps and challenges](/5.-Reflection/5.3.-Next-steps-and-challenges)
-
 [**Show all pages**](/pages)
