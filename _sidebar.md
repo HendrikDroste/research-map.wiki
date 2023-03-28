@@ -1,4 +1,4 @@
-[Home](/home)
+[**Home**](/home)
 1. **Introduction**
     1. [Project goals](/1.-Introduction/1.1.-Project-goals)
     2. [Project environment](/1.-Introduction/1.2.-Project-environment)
